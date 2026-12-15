@@ -4,12 +4,16 @@ Windows 桌面工具，用于在 ChatGPT 账号和本地 API 之间切换 Codex 
 
 **[下载 Windows 最新版 · CodexSwitcher.exe](https://github.com/KXworldingithub/codexswitcher/releases/latest/download/CodexSwitcher.exe)**　｜　[更新记录](https://github.com/KXworldingithub/codexswitcher/releases)
 
+![Codex 登录切换器主界面，使用示例 API 地址和模型数据](switcher.png)
+
 ## 开始使用
 
 1. 将 `CodexSwitcher.exe` 保存到桌面或其他可写文件夹，双击运行。请在 Windows 上安装 Microsoft Edge 或 Google Chrome。
 2. 切换登录方式前，请先完全退出 Codex。在切换器中选择 ChatGPT 账号或本地 API。
-3. 使用本地 API 时，填写服务地址和密钥，选择模型及推理强度，点击「验证并应用到 Codex」。连接验证会发送一次简短的模型请求。
+3. 使用本地 API 时，填写服务地址和密钥。可以从「服务器模型」选择对话模型，在「推理强度与模式」中查看可选项。点击「验证并应用到 Codex」会发送一次简短的模型请求，可能产生费用。
 4. 重新打开 Codex，让新的登录配置生效。
+
+深青色卡片标出正在使用的登录方式。「当前状态」显示已生效的配置。窗口较窄时，当前状态、配置备份、操作记录和生图入口会移到表单下方。
 
 ## 软件更新
 
