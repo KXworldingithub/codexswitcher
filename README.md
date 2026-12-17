@@ -1,12 +1,24 @@
 # Codex 登录切换器
 
-Windows 桌面工具，用于在 ChatGPT 账号和本地 API 之间切换 Codex 登录方式，支持同步服务器模型列表、选择推理强度、备份及恢复配置。
+Windows 桌面工具，支持切换多个 ChatGPT 账号与本地 API、同步模型列表、选择推理强度、备份及恢复配置。
 
-**[下载 Windows 最新版 · CodexSwitcher.exe](https://github.com/KXworldingithub/codexswitcher/releases/latest/download/CodexSwitcher.exe)**　｜　[更新记录](https://github.com/KXworldingithub/codexswitcher/releases)
+**[下载 v1.1.0 多账号版 · Windows 预发布版](https://github.com/KXworldingithub/codexswitcher/releases/download/v1.1.0/CodexSwitcher.exe)**　｜　[下载签名正式版](https://github.com/KXworldingithub/codexswitcher/releases/latest/download/CodexSwitcher.exe)　｜　[更新记录](https://github.com/KXworldingithub/codexswitcher/releases)
 
-![Codex 登录切换器主界面，使用示例 API 地址和模型数据](switcher.png)
+v1.1.0 多账号版需要手动下载。切换器内的「检查更新」只接收带有更新签名的正式版。
 
-## 开始使用
+![v1.1.0 多账号界面，图中均为示例账号](accounts.png)
+
+## 添加和切换账号
+
+1. 打开「ChatGPT 账号」，点击「登录 ChatGPT」或「添加账号」，在浏览器完成官方授权。添加另一个账号时，如果浏览器自动选中了先前的账号，可点击「用隐私窗口打开」。
+2. 点击目标账号右侧的「切换」。如果 Codex 正在运行，保持切换器打开并完全退出 Codex。看到切换成功提示后再打开 Codex。
+3. 点击账号旁的「…」设置备注。移除当前账号前，请先切换到其他账号或本地 API。
+
+账号列表使用当前 Windows 用户的密钥在本机加密保存。
+
+## 使用本地 API
+
+![本地 API 配置，图中均为示例数据](switcher.png)
 
 1. 将 `CodexSwitcher.exe` 保存到桌面或其他可写文件夹，双击运行。请在 Windows 上安装 Microsoft Edge 或 Google Chrome。
 2. 切换登录方式前，请先完全退出 Codex。在切换器中选择 ChatGPT 账号或本地 API。
