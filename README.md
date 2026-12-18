@@ -2,11 +2,11 @@
 
 Windows 桌面工具，支持切换多个 ChatGPT 账号与本地 API、同步模型列表、选择推理强度、备份及恢复配置。
 
-**[下载 v1.1.0 多账号版 · Windows 预发布版](https://github.com/KXworldingithub/codexswitcher/releases/download/v1.1.0/CodexSwitcher.exe)**　｜　[下载签名正式版](https://github.com/KXworldingithub/codexswitcher/releases/latest/download/CodexSwitcher.exe)　｜　[更新记录](https://github.com/KXworldingithub/codexswitcher/releases)
+**[下载 Windows 最新正式版 · CodexSwitcher.exe](https://github.com/KXworldingithub/codexswitcher/releases/latest/download/CodexSwitcher.exe)**　｜　[更新记录](https://github.com/KXworldingithub/codexswitcher/releases)
 
-v1.1.0 多账号版需要手动下载。切换器内的「检查更新」只接收带有更新签名的正式版。
+**从 v1.0.9、v1.1.0 或更早版本升级时，请手动下载一次。** v1.1.1 更换了更新签名密钥，旧版无法验证新签名。请关闭切换器，下载上方的 `CodexSwitcher.exe`，用它替换原程序后打开。以后发布新版时，即可在弹窗里点击「立即更新」。
 
-![v1.1.0 多账号界面，图中均为示例账号](accounts.png)
+![多账号界面，图中均为示例账号](accounts.png)
 
 ## 添加和切换账号
 
@@ -29,11 +29,11 @@ v1.1.0 多账号版需要手动下载。切换器内的「检查更新」只接�
 
 ## 软件更新
 
-从 v1.0.8 起，登录切换器在启动时及运行期间每 6 小时检查 GitHub 正式版。发现新版本会弹窗显示版本号、更新内容和文件大小。点击「立即更新」即可下载并重启切换器。也可以选择「稍后提醒」或「跳过此版本」。
+登录切换器在启动时及运行期间每 6 小时检查 GitHub 正式版。发现新版本会弹窗显示版本号、更新内容和文件大小。点击「立即更新」即可下载、验证签名并重启切换器。也可以选择「稍后提醒」或「跳过此版本」。
 
 点击右上角「检查更新」可随时手动检查，包括之前跳过的版本。已是最新版时，点击「预览更新弹窗」即可查看示例。
 
-使用 v1.0.7 及更早版本的用户，请先手动下载一次最新版。普通用户只需下载 `CodexSwitcher.exe`。发行版中的 `.sig` 文件由切换器自动读取，用于验证更新程序的版本及签名。
+手动下载时只需获取 `CodexSwitcher.exe`。在线更新时，切换器会自动读取同一发行版中的 `CodexSwitcher.exe.sig`，验证程序内容和版本号。
 
 ## 本地数据
 
