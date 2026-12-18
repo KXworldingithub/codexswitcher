@@ -1,12 +1,12 @@
 # Codex 登录切换器
 
-Windows 桌面工具，支持切换多个 ChatGPT 账号与本地 API、同步模型列表、选择推理强度、备份及恢复配置。
+Windows 桌面工具，支持查看各账号的 Codex 剩余额度、切换多个 ChatGPT 账号与本地 API、同步模型列表、选择推理强度、备份及恢复配置。
 
 **[下载 Windows 最新正式版 · CodexSwitcher.exe](https://github.com/KXworldingithub/codexswitcher/releases/latest/download/CodexSwitcher.exe)**　｜　[更新记录](https://github.com/KXworldingithub/codexswitcher/releases)
 
 **从 v1.0.9、v1.1.0 或更早版本升级时，请手动下载一次。** v1.1.1 更换了更新签名密钥，旧版无法验证新签名。请关闭切换器，下载上方的 `CodexSwitcher.exe`，用它替换原程序后打开。以后发布新版时，即可在弹窗里点击「立即更新」。
 
-![多账号界面，图中均为示例账号](accounts.png)
+![多账号界面，图中账号和额度均为示例数据](accounts.png)
 
 ## 添加和切换账号
 
@@ -15,6 +15,12 @@ Windows 桌面工具，支持切换多个 ChatGPT 账号与本地 API、同步�
 3. 点击账号旁的「…」设置备注。移除当前账号前，请先切换到其他账号或本地 API。
 
 账号列表使用当前 Windows 用户的密钥在本机加密保存。
+
+## 查看剩余额度
+
+打开「ChatGPT 账号」后，切换器会使用各账号已有的登录授权，通过 HTTPS 向 ChatGPT 查询 Codex 额度。账号页可见时约每 5 分钟刷新一次，也可以点击「刷新额度」手动查询。
+
+进度条按账号实际提供的周期显示剩余比例和本地重置时间。剩余 25% 及以下时进度条为橙色，10% 及以下时为红色。窗口变窄时，进度条会移到账号信息下方。授权过期时可点击「重新登录」，查询失败时可稍后刷新。
 
 ## 使用本地 API
 
