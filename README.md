@@ -1,12 +1,12 @@
 # Codex 登录切换器
 
-Windows 桌面工具，支持查看 ChatGPT 账号和 Cockpit Tools 中转账号的 Codex 剩余额度、切换多个 ChatGPT 账号与本地 API、同步模型列表、选择推理强度、备份及恢复配置。
+Windows 桌面工具，可在多个 ChatGPT 账号与本地 API 之间切换，查看 Codex 剩余额度、Token 用量和费用。支持同步模型列表、选择推理强度、备份及恢复配置。
 
 **[下载 Windows 最新正式版 · CodexSwitcher.exe](https://github.com/KXworldingithub/codexswitcher/releases/latest/download/CodexSwitcher.exe)**　｜　[更新记录](https://github.com/KXworldingithub/codexswitcher/releases)
 
 **从 v1.0.9、v1.1.0 或更早版本升级时，请手动下载一次。** v1.1.1 更换了更新签名密钥，旧版无法验证新签名。请关闭切换器，下载上方的 `CodexSwitcher.exe`，用它替换原程序后打开。以后发布新版时，即可在弹窗里点击「立即更新」。
 
-![多账号界面，图中账号和额度均为示例数据](accounts.png)
+![每个账号下方显示今日用量和预估费用，图中均为示例数据](accounts.png)
 
 ## 添加和切换账号
 
@@ -24,7 +24,7 @@ Windows 桌面工具，支持查看 ChatGPT 账号和 Cockpit Tools 中转账号
 
 ## 使用本地 API
 
-![本地 API 配置和中转主账号周额度，图中均为示例数据](switcher.png)
+![中转主账号周额度和当前 Key 今日用量，图中均为示例数据](switcher.png)
 
 1. 将 `CodexSwitcher.exe` 保存到桌面或其他可写文件夹，双击运行。请在 Windows 上安装 Microsoft Edge 或 Google Chrome。
 2. 切换登录方式前，请先完全退出 Codex。在切换器中选择 ChatGPT 账号或本地 API。
@@ -38,6 +38,20 @@ Windows 桌面工具，支持查看 ChatGPT 账号和 Cockpit Tools 中转账号
 如果已通过切换器应用 Cockpit Tools 的 `agt_codex_` 密钥，打开「本地 API」即可看到额度进度条。切换器使用当前地址和密钥读取中转站的 `/v1/cockpit/quota` 接口，中转电脑无需额外安装工具。页面可见时约每分钟自动刷新一次，也可以点击进度条右侧的刷新按钮。
 
 当密钥关联一个账号时，显示「中转主账号」的剩余周额度。关联多个账号时，显示「中转账号池」的可用账号数及各周期的汇总剩余比例。中转站提供 5 小时额度时会一并显示。时间标记表示中转站的数据更新时间，数据过期时会有提示。
+
+## 查看 Token 用量和费用
+
+点击账号卡片下方的「今日用量」或本地 API 页的「此 Key 今日用量」，可查看今日、近 7 天和近 30 天的用量趋势、普通输入、缓存输入和输出 Token，以及美元费用和人民币换算。
+
+- **ChatGPT 账号**按本机可归属到该账号的 Codex 会话分别统计，金额为按 API 单价折算的预估值。实际订阅费用以服务商账单为准。
+- **普通本地 API**按当前地址和密钥对应的本机会话估算。首次整理记录时，页面会自动刷新。
+- **Cockpit Tools 中转站**在剩余额度下方显示当前 Key 在所有设备上的汇总用量。费用优先显示中转站的已结算金额，部分请求未计量时会标明预估或待定价。
+
+在右上角「设置」中可切换自动汇率和手动汇率，或为模型填写每百万 Token 的普通输入、缓存输入和输出单价。
+
+## 关闭窗口和系统托盘
+
+首次关闭窗口时，可选择「最小化到系统托盘」或「直接退出」，并可勾选记住选择。双击托盘图标可恢复窗口，右键菜单可退出程序。打开「设置」可随时更改关闭行为，或恢复为每次询问。
 
 ## 软件更新
 
